@@ -1,0 +1,7 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables></variables><block type="device_forever" id="0s|rpyhKVCMw5{;%Qg{*" x="0" y="0"><statement name="HANDLER"><block type="basic_show_icon" id="nfel#__Mkz@M%.jlEp_A"><field name="i">IconNames.Heart</field><next><block type="device_pause" id="$`Q/`Pu+?k%;P{@8n2C;"><value name="pause"><shadow type="timePicker" id="I=_qG1PCU`xQ;fBQB6l:"><field name="ms">500</field></shadow></value><next><block type="basic_show_icon" id="(iD~L(1ST!dwxAk1e{.Y"><field name="i">IconNames.SmallHeart</field><next><block type="device_pause" id="Q#v)m(;CS8:f!Rs]g*il"><value name="pause"><shadow type="timePicker" id="iCF13S8D7R^w;N+_S%#E"><field name="ms">100</field></shadow></value><next><block type="device_show_leds" id="AKbgkZh+F{DFlv45BVqm"><field name="LEDS">`
+        . . . . . 
+        . . . . . 
+        . . . . . 
+        . . . . . 
+        . . . . .
+        `</field><next><block type="device_pause" id="3g5I^waeYGMbOFx*;thp"><value name="pause"><shadow type="timePicker" id="0nAyDb~}kkGU*/k}iX#n"><field name="ms">100</field></shadow></value><next><block type="basic_show_icon" id="A-[/ngrT*K_i#xLy[Un="><field name="i">IconNames.SmallHeart</field></block></next></block></next></block></next></block></next></block></next></block></next></block></statement></block></xml>
